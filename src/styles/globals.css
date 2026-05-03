@@ -1,0 +1,250 @@
+:root {
+  font-family: "Segoe UI", sans-serif;
+  color: #172026;
+  background: #f7f2f0;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(127, 29, 29, 0.13), transparent 300px),
+    radial-gradient(circle at 88% 8%, rgba(120, 53, 15, 0.1), transparent 260px),
+    linear-gradient(180deg, #f8f1ef 0%, #f5f1ed 44%, #f6f7f9 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-layout {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.app-shell {
+  width: min(1440px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0 44px;
+}
+
+.app-header {
+  margin-bottom: 16px;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(255, 247, 247, 0.96), rgba(250, 245, 240, 0.94)),
+    #ffffff;
+  border: 1px solid rgba(127, 29, 29, 0.09);
+}
+
+.app-title {
+  margin: 10px 0 4px !important;
+}
+
+.header-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(127, 29, 29, 0.1);
+}
+
+.header-stat-item {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+
+.stat-students {
+  background: #fff1f2;
+  border-color: #fecdd3;
+}
+
+.stat-filters {
+  background: #f8f0e8;
+  border-color: #ead2bd;
+}
+
+.stat-draft {
+  background: #f4f4f5;
+  border-color: #d4d4d8;
+}
+
+.metrics-row,
+.section-card {
+  margin-bottom: 16px;
+}
+
+.section-card {
+  border: 1px solid rgba(23, 32, 38, 0.06);
+  box-shadow: 0 10px 30px rgba(42, 57, 65, 0.07);
+}
+
+.section-card .ant-card-head {
+  background: linear-gradient(90deg, rgba(255, 241, 242, 0.72), rgba(255, 255, 255, 0));
+  border-bottom-color: rgba(127, 29, 29, 0.08);
+}
+
+.section-card .ant-card-head-title {
+  color: #172026;
+}
+
+.students-table-card .ant-table-thead > tr > th {
+  background: #fbf0ef;
+  color: #3d1818;
+}
+
+.students-table-card .ant-table-tbody > tr:hover > td {
+  background: #fff7f5 !important;
+}
+
+.metric-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(23, 32, 38, 0.06);
+}
+
+.metric-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  background: var(--metric-accent, #7f1d1d);
+}
+
+.metric-total {
+  --metric-accent: #7f1d1d;
+  background: #fff1f2;
+}
+
+.metric-active {
+  --metric-accent: #9f2a2a;
+  background: #fff7ed;
+}
+
+.metric-inactive {
+  --metric-accent: #57534e;
+  background: #f5f5f4;
+}
+
+.metric-average {
+  --metric-accent: #92400e;
+  background: #fdf6ec;
+}
+
+.metric-adults {
+  --metric-accent: #854d0e;
+  background: #faf5e8;
+}
+
+.metric-location {
+  --metric-accent: #7f1d1d;
+  background: #fdf2f2;
+}
+
+.metric-card .ant-statistic-title {
+  color: #56636f;
+}
+
+.metric-card .ant-statistic-content {
+  color: #172026;
+}
+
+.metric-card .ant-statistic-content-prefix {
+  color: var(--metric-accent, #7f1d1d);
+}
+
+.filter-footer {
+  width: 100%;
+  justify-content: space-between;
+  padding-top: 4px;
+}
+
+.support-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.75fr) minmax(280px, 0.75fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.career-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 16px;
+  width: 100%;
+  align-items: center;
+}
+
+.career-item .ant-progress-bg {
+  background: linear-gradient(90deg, #7f1d1d, #b45309);
+}
+
+.feedback-stack,
+.modal-content-stack,
+.full-input {
+  width: 100%;
+}
+
+.student-form .ant-form-item {
+  margin-bottom: 14px;
+}
+
+.map-card .ant-card-body,
+.map-picker-card .ant-card-body {
+  display: grid;
+  gap: 12px;
+}
+
+.map-frame {
+  min-height: 260px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(127, 29, 29, 0.16);
+}
+
+.map-frame-large {
+  min-height: 360px;
+}
+
+.map-fields .ant-form-item {
+  margin-bottom: 8px;
+}
+
+.student-location-marker span {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #7f1d1d;
+  border: 3px solid #fff;
+  box-shadow: 0 10px 18px rgba(127, 29, 29, 0.24);
+}
+
+@media (max-width: 1180px) {
+  .support-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    width: min(100% - 20px, 100%);
+    padding-top: 18px;
+  }
+
+  .header-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
